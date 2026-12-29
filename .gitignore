@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.streamlit/secrets.toml
+
+# Local copies of user submissions written by the app (keep the folder itself)
+submissions/*.py
+!submissions/.gitkeep
